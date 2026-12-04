@@ -10,9 +10,9 @@ window.SITE_CONTENT = {
   description: "A customizable floral birthday greeting, photo gallery, and heartfelt letter template.",
 
   occasion: "Happy Birthday",
-  recipientName: "Your Person",
+  recipientName: "Narayaniii",
   heroEyebrow: "A little celebration, made with love",
-  heroSubtitle: "Replace this line with a short wish for someone special.",
+  heroSubtitle: "A very very happy birthday to you Narayniii",
 
   galleryEyebrow: "A few favorite moments",
   galleryHeading: "Our little gallery",
@@ -20,8 +20,8 @@ window.SITE_CONTENT = {
     {
       src: "assets/placeholders/photo-1.svg",
       alt: "Floral placeholder labeled Add photo 1",
-      caption: "Add your caption",
-      date: "Add a date or memory"
+      caption: "Our first date ❤️",
+      date: "10th December 2025"
     },
     {
       src: "assets/placeholders/photo-2.svg",
@@ -32,25 +32,25 @@ window.SITE_CONTENT = {
     {
       src: "assets/placeholders/photo-3.svg",
       alt: "Floral placeholder labeled Add photo 3",
-      caption: "Add your caption",
-      date: "Add a date or memory"
+      caption: "Our 1st photo together",
+      date: "5th December 2025"
     },
     {
       src: "assets/placeholders/photo-4.svg",
       alt: "Floral placeholder labeled Add photo 4",
-      caption: "Add your caption",
-      date: "Add a date or memory"
+      caption: "That icecream date❤️",
+      date: "15th May 2026"
     }
   ],
 
-  letterDate: "Month Day, Year",
-  salutation: "My dearest [name],",
+  letterDate: "December 5, 2025",
+  salutation: "My dearest Narayani,",
   letterParagraphs: [
-    "Write your message here.",
-    "Add another memory, wish, or reason this person matters to you.",
-    "Keep writing until the letter sounds unmistakably like you."
+    "I will always love you and my Love for you will never get less ,it will only increase.Past year was very cruel for you but don't you worry this very will be great for both of us. I promise I'll make you the happiest girl in the world. You're the best thing that has ever happened to me.",
+    "I hope you always forgive me when I sleep(pun intended)but I promise I'll never make you sad",
+    "Please keep bullying me yaaaaawr ❤️🥰"
   ],
-  signature: "With love, [your name]",
+  signature: "With love, Abhass",
   footerText: "Made with care — customize every word and memory.",
 
   petals: {
