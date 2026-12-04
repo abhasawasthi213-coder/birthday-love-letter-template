@@ -26,8 +26,8 @@ window.SITE_CONTENT = {
     {
       src: "assets/placeholders/photo-2.svg",
       alt: "Floral placeholder labeled Add photo 2",
-      caption: "Add your caption",
-      date: "Add a date or memory"
+      caption: "Photobooth ❤️💋",
+      date: "5th June 2025"
     },
     {
       src: "assets/placeholders/photo-3.svg",
@@ -51,7 +51,7 @@ window.SITE_CONTENT = {
     "Please keep bullying me yaaaaawr ❤️🥰"
   ],
   signature: "With love, Abhass",
-  footerText: "Made with care — customize every word and memory.",
+  footerText: "Made with all my love and joy for my babyyy",
 
   petals: {
     enabled: true,
