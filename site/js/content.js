@@ -18,25 +18,25 @@ window.SITE_CONTENT = {
   galleryHeading: "Our little gallery",
   photos: [
     {
-      src: "assets/placeholders/photo-1.svg",
+      src: "assets/placeholders/Screenshot_20261204-214201_Photos.png",
       alt: "Floral placeholder labeled Add photo 1",
       caption: "Our first date ❤️",
       date: "10th December 2025"
     },
     {
-      src: "assets/placeholders/photo-2.svg",
+      src: "assets/placeholders/Screenshot_20261204-214226_Photos.png",
       alt: "Floral placeholder labeled Add photo 2",
       caption: "Photobooth ❤️💋",
       date: "5th June 2025"
     },
     {
-      src: "assets/placeholders/photo-3.svg",
+      src: "assets/placeholders/Screenshot_20261204-214308_Photos.png",
       alt: "Floral placeholder labeled Add photo 3",
       caption: "Our 1st photo together",
       date: "5th December 2025"
     },
     {
-      src: "assets/placeholders/photo-4.svg",
+      src: "assets/placeholders/Screenshot_20261204-214343_Photos.png",
       alt: "Floral placeholder labeled Add photo 4",
       caption: "That icecream date❤️",
       date: "15th May 2026"
